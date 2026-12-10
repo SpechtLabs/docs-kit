@@ -10,7 +10,7 @@
         "swagger-ui-dist": "^5.36.0",
       },
       "devDependencies": {
-        "@types/node": "^24.19.4",
+        "@types/node": "^24.19.5",
         "@vuepress/bundler-vite": "2.0.0-rc.33",
         "sass-embedded": "^1.109.0",
         "typescript": "^6.0.3",
