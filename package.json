@@ -38,7 +38,7 @@
   "peerDependencies": {
     "vue": "^3.5.47",
     "vuepress": ">=2.0.0-rc.33",
-    "vuepress-theme-plume": ">=1.0.0-rc.220"
+    "vuepress-theme-plume": ">=1.0.0-rc.221"
   },
   "devDependencies": {
     "@types/node": "^24.19.5",
@@ -48,6 +48,6 @@
     "vue": "^3.5.47",
     "vue-tsc": "^3.4.1",
     "vuepress": "2.0.0-rc.33",
-    "vuepress-theme-plume": "1.0.0-rc.220"
+    "vuepress-theme-plume": "1.0.0-rc.221"
   }
 }
