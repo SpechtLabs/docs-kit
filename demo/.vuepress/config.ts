@@ -19,6 +19,7 @@ export default defineUserConfig({
         repos: ["SpechtLabs/sigil", "SpechtLabs/telegram-tui", "SpechtLabs/StaticPages"],
         orgs: ["SpechtLabs"],
       },
+      roadmaps: { example: "roadmap.yml" },
     }),
   ],
 

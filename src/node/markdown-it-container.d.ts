@@ -7,3 +7,15 @@ declare module "markdown-it-container" {
   const container: PluginWithParams;
   export default container;
 }
+
+// markdown-it ships no types, and @types/markdown-it at the top level is the
+// version that doesn't line up with VuePress's. The road map reader renders
+// descriptions with it and needs no more than this.
+declare module "markdown-it" {
+  export type PluginWithParams = (md: any, ...params: any[]) => void;
+
+  export default class MarkdownIt {
+    constructor(options?: { html?: boolean; linkify?: boolean });
+    render(source: string): string;
+  }
+}

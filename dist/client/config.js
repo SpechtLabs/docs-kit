@@ -5,6 +5,7 @@ import FileTree from "../../components/FileTree.vue";
 import ListCompare from "../../components/ListCompare.vue";
 import Projects from "../../components/Projects.vue";
 import Releases from "../../components/Releases.vue";
+import Roadmap from "../../components/Roadmap.vue";
 import SwaggerUI from "../../components/SwaggerUI.vue";
 import Terminal from "../../components/Terminal.vue";
 import VPContributors from "../../components/VPContributors.vue";
@@ -21,6 +22,7 @@ export default defineClientConfig({
         app.component("ListCompare", ListCompare);
         app.component("Projects", Projects);
         app.component("Releases", Releases);
+        app.component("Roadmap", Roadmap);
         app.component("SwaggerUI", SwaggerUI);
         app.component("Terminal", Terminal);
         // Home page sections (`type: VPContributors` in the home frontmatter)

@@ -1,5 +1,7 @@
 ---
 title: Components
+createTime: 2026/12/27 00:59:13
+permalink: /ddw0uotv/
 ---
 
 ## Terminal
@@ -44,3 +46,11 @@ A Linux-only project:
 ## Swagger UI
 
 <SwaggerUI url="/swagger.json" />
+
+## Roadmap
+
+<Roadmap />
+
+With `collapsed`, the deliverables of each milestone fold behind a count:
+
+<Roadmap collapsed />

@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=https://schemas.sierrasoftworks.com/roadmap/v1/schema.json
+title: Roadmap of an example project
+description: |
+  A road map in the format of [roadmap.sierrasoftworks.com](https://roadmap.sierrasoftworks.com), shown by the `Roadmap` component.
+  Descriptions are **Markdown**.
+authors:
+  - name: SpechtLabs
+    contact: https://github.com/SpechtLabs
+timeline:
+  - date: 2026-01-15
+    title: First release
+    description: The first tagged version.
+  - date: 2026-06-01
+    title: Version 1.0
+    description: The file format is stable from here on.
+objectives:
+  - title: One file
+    description: The road map is one YAML file next to the pages of the site.
+  - title: One look
+    description: It looks the way the road map project's own renderers show it.
+milestones:
+  - title: Read the file
+    description: The plugin reads the file when the site is built.
+    reference: https://roadmap.sierrasoftworks.com/guide/
+    deliverables:
+      - title: Parse the YAML
+        description: A mistake in the file fails the build and names the place.
+        state: DONE
+        requirement: MUST
+      - title: Render descriptions
+        description: Descriptions are Markdown and become HTML at build time.
+        state: DONE
+        requirement: SHOULD
+  - title: Show it
+    description: The component draws the milestones on a line.
+    deliverables:
+      - title: A card for each deliverable
+        description: The bar on the left edge has the color of the state.
+        state: DOING
+        requirement: MUST
+      - title: Fold the deliverables
+        description: With `collapsed`, each milestone shows a count first.
+        state: TODO
+        requirement: MAY
+      - title: A chart of dependencies
+        state: SKIP

@@ -146,6 +146,32 @@ Recordings are played with [asciinema-player](https://docs.asciinema.org/manual/
 
 Swagger UI is loaded only on pages that use it. `url` defaults to `/swagger.json`, served from `.vuepress/public`.
 
+### Roadmap
+
+A road map file in the format of [roadmap.sierrasoftworks.com](https://roadmap.sierrasoftworks.com), shown in the layout of that project's own HTML renderer: the authors, the important dates, the objectives, and the milestones on a line with a card for each deliverable.
+
+Give the file a name in `config.ts`. A relative path starts at the site's source directory:
+
+```ts
+docsKitPlugin({
+  roadmaps: { roadmap: "roadmap.yml" },
+}),
+```
+
+Then put the component on a page:
+
+```md
+---
+title: Roadmap
+---
+
+<Roadmap />
+```
+
+`<Roadmap collapsed />` folds the deliverables of each milestone behind a line that counts them by state. A site with several road maps chooses one with `<Roadmap name="roadmap" />`.
+
+The file is read when the site is built, and its descriptions are Markdown. A state or requirement the format doesn't know fails the build with the place of the mistake. The component shows no title, because the page has one.
+
 ## Development
 
 ```sh

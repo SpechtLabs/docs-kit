@@ -1,6 +1,7 @@
 import { getDirname, path } from "vuepress/utils";
 import { castContainer, terminalContainer } from "./containers.js";
 import { fetchGitHubData } from "./github.js";
+import { loadRoadmaps } from "./roadmap.js";
 const __dirname = getDirname(import.meta.url);
 export const docsKitPlugin = (options = {}) => ({
     name: "@spechtlabs/docs-kit",
@@ -22,5 +23,8 @@ export const docsKitPlugin = (options = {}) => ({
             data.error = err.message;
         }
         await app.writeTemp("docs-kit/github.js", `export default ${JSON.stringify(data)}\n`);
+        // A road map is a file of the site, so a mistake in it fails the build
+        const roadmaps = await loadRoadmaps(options.roadmaps ?? {}, app.dir.source());
+        await app.writeTemp("docs-kit/roadmaps.js", `export default ${JSON.stringify(roadmaps)}\n`);
     },
 });

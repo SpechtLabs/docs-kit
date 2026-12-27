@@ -14,6 +14,7 @@ config:
       - FileTree
       - SwaggerUI
       - Releases
+      - Roadmap
 
   # MD040: Every fenced code block needs a language tag.
   MD040: true

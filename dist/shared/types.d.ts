@@ -49,3 +49,40 @@ export interface GitHubData {
     orgs: Record<string, OrgData>;
     error?: string;
 }
+export type DeliverableState = "TODO" | "DOING" | "DONE" | "SKIP";
+export type DeliverableRequirement = "MUST" | "SHOULD" | "MAY";
+export interface RoadmapAuthor {
+    name: string;
+    contact: string;
+}
+export interface RoadmapDate {
+    date: string;
+    title: string;
+    description_html: string;
+}
+export interface RoadmapObjective {
+    title: string;
+    description_html: string;
+}
+export interface RoadmapDeliverable {
+    title: string;
+    description_html: string;
+    reference?: string;
+    state: DeliverableState;
+    requirement?: DeliverableRequirement;
+}
+export interface RoadmapMilestone {
+    title: string;
+    description_html: string;
+    reference?: string;
+    deliverables: RoadmapDeliverable[];
+}
+export interface RoadmapData {
+    title: string;
+    description_html: string;
+    authors: RoadmapAuthor[];
+    timeline: RoadmapDate[];
+    objectives: RoadmapObjective[];
+    milestones: RoadmapMilestone[];
+}
+export type RoadmapsData = Record<string, RoadmapData>;
