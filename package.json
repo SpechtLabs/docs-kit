@@ -52,5 +52,8 @@
     "vue-tsc": "^3.4.5",
     "vuepress": "2.0.0-rc.33",
     "vuepress-theme-plume": "1.0.0-rc.221"
+  },
+  "overrides": {
+    "vue-router": "^5.7.7"
   }
 }

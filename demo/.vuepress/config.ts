@@ -27,6 +27,8 @@ export default defineUserConfig({
     editLink: false,
     lastUpdated: false,
     contributors: false,
-    search: false,
+    // On, like in every real site: without it the theme's navbar renders a
+    // SearchBox that does not exist, and hydration reports a mismatch.
+    search: { provider: "local" },
   }),
 });
