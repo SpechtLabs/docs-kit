@@ -62,6 +62,10 @@ description = "Build the demo site into demo/.vuepress/dist"
 depends = ["build"]
 run = "bun run demo:build"
 
+[tasks.demo-check]
+description = "Open every built demo page in Chrome and fail on script errors (CHROME= sets the path)"
+run = "bun check-pages.ts demo/.vuepress/dist"
+
 # `mise run fmt` rewrites what has a canonical form; `mise run lint` checks
 # the same things without touching a file.
 [tasks.fmt]

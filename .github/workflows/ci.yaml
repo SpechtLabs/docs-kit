@@ -82,3 +82,6 @@ jobs:
           # Authenticates the build-time GitHub API calls (60 requests/hour
           # without it, 1,000 with it).
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Open every page in Chrome
+        run: mise run demo-check
