@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.1.3](https://github.com/SpechtLabs/docs-kit/compare/v0.1.2...v0.1.3) (2027-01-02)
+
+
+### Features
+
+* Roadmap component for road map files ([39b5970](https://github.com/SpechtLabs/docs-kit/commit/39b5970d55a7cfed3506bb4541b9dde77926d758))
+
+
+### Bug Fixes
+
+* **deps:** update dependency js-yaml to ^5.6.1 ([#167](https://github.com/SpechtLabs/docs-kit/issues/167)) ([037b152](https://github.com/SpechtLabs/docs-kit/commit/037b152e319e627f732510a845161dc7ccc80705))
+* **deps:** update dependency js-yaml to ^5.6.2 ([#173](https://github.com/SpechtLabs/docs-kit/issues/173)) ([8c53f7f](https://github.com/SpechtLabs/docs-kit/commit/8c53f7f93c8e2945eb663cd52d70e0b326f39166))
+* **deps:** update dependency js-yaml to ^5.7.0 ([#184](https://github.com/SpechtLabs/docs-kit/issues/184)) ([aa67e1a](https://github.com/SpechtLabs/docs-kit/commit/aa67e1a72f12e6aa3a997dca515f1200ab9d7e06))
+* **deps:** update dependency markdown-it to ^14.4.0 [security] ([#166](https://github.com/SpechtLabs/docs-kit/issues/166)) ([904e564](https://github.com/SpechtLabs/docs-kit/commit/904e5647f1e5c793d442fd796a40e85111414c0c))
+* **deps:** update dependency markdown-it to ^14.4.1 ([#168](https://github.com/SpechtLabs/docs-kit/issues/168)) ([8ed8e07](https://github.com/SpechtLabs/docs-kit/commit/8ed8e0775914f5608d5b9711a461c59b92914141))
+* **deps:** update dependency markdown-it to ^14.5.0 ([#178](https://github.com/SpechtLabs/docs-kit/issues/178)) ([5e34739](https://github.com/SpechtLabs/docs-kit/commit/5e347397f66b63573186981aae74e66b194fadac))
+
 ## [0.1.2](https://github.com/SpechtLabs/docs-kit/compare/v0.1.1...v0.1.2) (2026-11-30)
 
 
